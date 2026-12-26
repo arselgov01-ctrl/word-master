@@ -10,7 +10,9 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -54,15 +56,19 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = BackgroundDark
                 ) {
-                    WordMasterNavigation(
-                        settings = settings,
-                        settingsViewModel = settingsViewModel,
-                        onQuizAnswer = { wasCorrect ->
-                            (application as? WordMasterApp)
-                                ?.adsManager
-                                ?.onQuizAnswer(this@MainActivity, wasCorrect)
-                        }
-                    )
+                    // Android 15+ рисует приложение под системными панелями:
+                    // отступаем, чтобы кнопки и баннер не оказались под ними.
+                    Box(modifier = Modifier.safeDrawingPadding()) {
+                        WordMasterNavigation(
+                            settings = settings,
+                            settingsViewModel = settingsViewModel,
+                            onQuizAnswer = { wasCorrect ->
+                                (application as? WordMasterApp)
+                                    ?.adsManager
+                                    ?.onQuizAnswer(this@MainActivity, wasCorrect)
+                            }
+                        )
+                    }
                 }
             }
         }
