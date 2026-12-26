@@ -34,7 +34,7 @@ import com.yandex.mobile.ads.common.AdRequestError
 import com.yandex.mobile.ads.common.ImpressionData
 
 /**
- * Yandex sticky banner (R-M-19297771-2). Renders as an inline ad
+ * Yandex sticky banner (R-M-20748334-2). Renders as an inline ad
  * sized to the device width via Yandex's recommended sticky size,
  * with a small × button in the top-right corner that lets the user
  * hide the banner for the current screen session. State is local to
