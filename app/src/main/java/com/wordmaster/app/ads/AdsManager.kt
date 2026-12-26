@@ -108,8 +108,8 @@ class AdsManager(context: Context) {
     companion object {
         private const val TAG = "AdsManager"
 
-        const val INTERSTITIAL_AD_UNIT_ID = "R-M-19297771-1"
-        const val BANNER_AD_UNIT_ID = "R-M-19297771-2"
+        const val INTERSTITIAL_AD_UNIT_ID = "R-M-20748334-1"
+        const val BANNER_AD_UNIT_ID = "R-M-20748334-2"
 
         /** Number of answered cards (correct or wrong) that triggers an interstitial. */
         private const val ANSWERS_PER_AD = 25
