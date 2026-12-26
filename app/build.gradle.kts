@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "com.wordmaster.app"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.wordmaster.app"
+        applicationId = "com.wordmaster.mobile"
         minSdk = 24
-        targetSdk = 34
-        versionCode = 3
-        versionName = "1.2"
+        targetSdk = 36
+        versionCode = 9
+        versionName = "1.8"
 
         vectorDrawables {
             useSupportLibrary = true

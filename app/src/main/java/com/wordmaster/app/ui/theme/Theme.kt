@@ -139,7 +139,9 @@ fun WordMasterTheme(
             val statusColor = appColors.background.toArgb()
             window.statusBarColor = statusColor
             window.navigationBarColor = statusColor
-            WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = !useDark
+            val insetsController = WindowCompat.getInsetsController(window, view)
+            insetsController.isAppearanceLightStatusBars = !useDark
+            insetsController.isAppearanceLightNavigationBars = !useDark
         }
     }
     CompositionLocalProvider(LocalAppColors provides appColors) {
